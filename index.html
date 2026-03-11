@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CloudStay | Hospitality Cloud</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div id="progress-bar"></div>
+<canvas id="particles"></canvas>
+
+<nav class="navbar">
+
+<div class="nav-inner">
+
+<h2 class="logo">CloudStay</h2>
+
+<ul>
+<li><a href="#solutions">Solutions</a></li>
+<li><a href="#pricing">Pricing</a></li>
+<li><a href="#advisor">AI Advisor</a></li>
+<li><a href="#architecture">Architecture</a></li>
+</ul>
+
+</div>
+
+</nav>
+
+
+
+<section class="hero">
+
+<div class="hero-content reveal">
+
+<h1>Hospitality Cloud Infrastructure</h1>
+
+<p>
+Enterprise cloud systems powering hotels with scalable infrastructure,
+AI analytics and real-time reservation platforms.
+</p>
+
+<a href="#pricing" class="cta">Explore Cloud Solutions</a>
+
+</div>
+
+</section>
+
+
+
+<section id="solutions" class="section reveal">
+
+<h2>Cloud Solutions for Hospitality</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Cloud PMS</h3>
+<p>Centralized property management and reservations.</p>
+</div>
+
+<div class="card">
+<h3>Guest Analytics</h3>
+<p>AI powered guest behaviour insights.</p>
+</div>
+
+<div class="card">
+<h3>Multi-Property Sync</h3>
+<p>Global hotel network synchronization.</p>
+</div>
+
+<div class="card">
+<h3>Revenue Forecasting</h3>
+<p>Machine learning pricing optimization.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="api" class="section reveal">
+
+<h2>Cloud APIs for Hospitality Systems</h2>
+
+<p>
+Modern hospitality platforms rely on cloud APIs to connect hotel
+management systems, booking platforms and analytics engines.
+These APIs allow hotels to synchronize reservations, update pricing
+and share guest data across multiple platforms in real time.
+</p>
+
+<div class="cards">
+
+<div class="card">
+<h3>Reservation API</h3>
+<p>
+Connect booking engines and hotel management systems
+to update room availability instantly.
+</p>
+</div>
+
+<div class="card">
+<h3>Payment API</h3>
+<p>
+Secure cloud APIs process online payments
+and integrate with global payment gateways.
+</p>
+</div>
+
+<div class="card">
+<h3>Analytics API</h3>
+<p>
+Cloud analytics APIs collect guest data
+to generate demand forecasts and pricing insights.
+</p>
+</div>
+
+<div class="card">
+<h3>Integration API</h3>
+<p>
+Connect hotels with travel platforms,
+mobile apps and third-party services.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="pricing" class="section reveal">
+
+<h2>Cloud Pricing Plans</h2>
+
+<div class="cards">
+
+<div class="card price">
+
+<h3>Starter</h3>
+<h1>₹3,999</h1>
+<p>Small hotel cloud infrastructure</p>
+
+</div>
+
+<div class="card price highlight">
+
+<h3>Professional</h3>
+<h1>₹9,999</h1>
+<p>Multi property analytics cloud</p>
+
+</div>
+
+<div class="card price">
+
+<h3>Enterprise</h3>
+<h1>₹29,999</h1>
+<p>Distributed global cloud architecture</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<div class="advisor-section">
+
+<h3 class="advisor-title">
+Hotel Size <span class="required-badge">Required</span>
+</h3>
+
+<div class="advisor-grid">
+
+<div class="option size" data-size="small">Small Hotel</div>
+<div class="option size" data-size="medium">Medium Hotel</div>
+<div class="option size" data-size="large">Hotel Chain</div>
+
+</div>
+
+</div>
+
+
+
+<div class="advisor-section">
+
+<h3 class="advisor-title">
+Monthly Bookings <span class="required-badge">Required</span>
+</h3>
+
+<div class="advisor-grid">
+
+<div class="option bookings" data-bookings="500">~500 Bookings</div>
+<div class="option bookings" data-bookings="2000">~2000 Bookings</div>
+<div class="option bookings" data-bookings="10000">~10000 Bookings</div>
+
+</div>
+
+</div>
+
+
+
+<div class="advisor-section">
+
+<h3 class="advisor-title">
+Infrastructure Features
+</h3>
+
+<div class="advisor-grid">
+
+<div class="option feature" data-feature="analytics">AI Analytics</div>
+<div class="option feature" data-feature="multi">Multi Property</div>
+<div class="option feature" data-feature="global">Global Infrastructure</div>
+
+</div>
+
+</div>
+
+
+<button class="analyze" onclick="startAnalysis()">Analyze Infrastructure</button>
+
+
+<div class="ai-scan">
+
+<div class="scan-circle">
+
+<div class="scan-ring"></div>
+<div class="scan-core"></div>
+
+</div>
+
+<p class="scan-text">Analyzing Infrastructure...</p>
+
+</div>
+
+
+<div id="ai-result" class="result-box"></div>
+
+</section>
+
+
+
+<section id="architecture" class="section reveal">
+
+<h2>Cloud Architecture</h2>
+
+<div class="diagram">
+
+<div class="node">Hotel System</div>
+<div class="node">Cloud API</div>
+<div class="node">Guest Database</div>
+<div class="node">AI Analytics</div>
+<div class="node">Global Servers</div>
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+<h3>CloudStay</h3>
+<p>Enterprise Hospitality Cloud Infrastructure</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,359 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+scroll-behavior:smooth;
+}
+
+body{
+background:#050505;
+color:white;
+overflow-x:hidden;
+}
+
+#particles{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+#progress-bar{
+position:fixed;
+top:0;
+left:0;
+height:4px;
+background:#ff7a00;
+width:0%;
+z-index:999;
+}
+
+.navbar{
+position:fixed;
+width:100%;
+background:black;
+z-index:100;
+}
+
+.nav-inner{
+max-width:1200px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+padding:20px;
+}
+
+.navbar ul{
+display:flex;
+list-style:none;
+}
+
+.navbar li{
+margin-left:30px;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+}
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:60px;
+color:#ff7a00;
+}
+
+.hero p{
+margin:20px auto;
+max-width:600px;
+}
+
+.cta{
+background:#ff7a00;
+padding:14px 40px;
+border-radius:30px;
+text-decoration:none;
+color:white;
+transition:0.3s;
+}
+
+.cta:hover{
+transform:scale(1.1);
+box-shadow:0 0 30px #ff7a00;
+}
+
+.section{
+max-width:1200px;
+margin:auto;
+padding:120px 20px;
+text-align:center;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:#111;
+padding:30px;
+border-radius:10px;
+transition:0.4s;
+border:1px solid #222;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.05);
+box-shadow:0 0 40px rgba(255,122,0,0.7);
+}
+
+.price.highlight{
+border:2px solid #ff7a00;
+}
+
+.advisor-grid{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.option{
+padding:15px 25px;
+border:1px solid #ff7a00;
+border-radius:10px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.option:hover{
+box-shadow:0 0 20px #ff7a00;
+}
+
+.option.selected{
+background:#ff7a00;
+}
+
+.analyze{
+margin-top:30px;
+padding:12px 30px;
+background:#ff7a00;
+border:none;
+cursor:pointer;
+}
+
+/* circular scanner */
+
+.ai-scan{
+display:none;
+margin-top:40px;
+text-align:center;
+}
+
+.scan-circle{
+position:relative;
+width:120px;
+height:120px;
+margin:auto;
+}
+
+.scan-ring{
+position:absolute;
+width:120px;
+height:120px;
+border:3px solid #ff7a00;
+border-radius:50%;
+animation:spin 1.2s linear infinite;
+box-shadow:0 0 20px #ff7a00;
+}
+
+.scan-core{
+position:absolute;
+top:25px;
+left:25px;
+width:70px;
+height:70px;
+border-radius:50%;
+background:#ff7a00;
+opacity:0.2;
+}
+
+.scan-text{
+margin-top:15px;
+color:#ff7a00;
+}
+
+@keyframes spin{
+
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+
+}
+
+.diagram{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.node{
+padding:15px 25px;
+border:1px solid #ff7a00;
+border-radius:10px;
+transition:0.3s;
+}
+
+.node:hover{
+box-shadow:0 0 25px #ff7a00;
+}
+
+/* reveal */
+
+.reveal{
+opacity:0;
+transform:translateY(40px);
+transition:1s ease;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+footer{
+padding:60px;
+text-align:center;
+background:black;
+}
+
+/* AI RESULT PANEL */
+
+.result-box{
+
+margin-top:40px;
+padding:30px;
+
+background:#111;
+
+border:1px solid #ff7a00;
+
+border-radius:12px;
+
+box-shadow:0 0 25px rgba(255,122,0,0.4);
+
+opacity:0;
+
+transform:translateY(20px);
+
+transition:0.6s;
+
+}
+
+.result-box.active{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+.result-box h3{
+
+color:#ff7a00;
+
+margin-bottom:10px;
+
+}
+
+.result-box ul{
+
+margin-top:15px;
+
+text-align:left;
+
+max-width:400px;
+
+margin-left:auto;
+
+margin-right:auto;
+
+}
+
+.advisor-title{
+
+margin-top:40px;
+
+color:#ff7a00;
+
+font-size:18px;
+
+}
+
+
+/* AI terminal analysis */
+
+.analysis-log{
+
+margin-top:30px;
+
+font-family:monospace;
+
+color:#ff7a00;
+
+opacity:0.8;
+
+line-height:1.8;
+
+}
+
+.required-badge{
+
+background:#ff7a00;
+color:black;
+
+font-size:12px;
+
+padding:3px 8px;
+
+border-radius:6px;
+
+margin-left:8px;
+
+font-weight:600;
+
+}
+
+.advisor-section{
+margin-top:50px;
+}
+
+.advisor-title{
+margin-bottom:15px;
+color:#ff7a00;
+}
+
+.required-badge{
+background:#ff7a00;
+color:black;
+padding:3px 8px;
+border-radius:6px;
+font-size:12px;
+margin-left:8px;
+font-weight:600;
+}
